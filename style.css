@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+}
+
+
+/* Estilização da Div Centralizada (Card) */
+.card-central {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+
+/* Espaçamento dos elementos internos */
+.card-central h1 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+
+.card-central p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.card-central img {
+   width: 120px;            /* Força a largura para 120px */
+    height: 120px;           /* Força a altura para 120px */
+    object-fit: cover;       /* Garante que a imagem não fique distorcida */
+    display: block;          /* Transforma a imagem em bloco */
+    margin: 0 auto 25px auto; /* O 'auto' nas laterais centraliza o bloco */
+    border-radius: 8px;
+}
+
+
+/* Estilização do Botão */
+.card-central button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+
+/* Efeito de passar o mouse e clicar no botão */
+.card-central button:hover {
+    background-color: #0056b3;
+}
+
+
+.card-central button:active {
+    transform: scale(0.95);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+}
+
+
+/* Estilização da Div Centralizada (Card) */
+.card-central {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+
+/* Espaçamento dos elementos internos */
+.card-central h1 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+
+.card-central p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.card-central img {
+   width: 120px;            /* Força a largura para 120px */
+    height: 120px;           /* Força a altura para 120px */
+    object-fit: cover;       /* Garante que a imagem não fique distorcida */
+    display: block;          /* Transforma a imagem em bloco */
+    margin: 0 auto 25px auto; /* O 'auto' nas laterais centraliza o bloco */
+    border-radius: 8px;
+}
+
+
+/* Estilização do Botão */
+.card-central button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+
+/* Efeito de passar o mouse e clicar no botão */
+.card-central button:hover {
+    background-color: #0056b3;
+}
+
+
+.card-central button:active {
+    transform: scale(0.95);
+}
